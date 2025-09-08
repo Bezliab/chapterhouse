@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "951966687820",
+    "project_id": "chapter-house-1eb7b",
+    "storage_bucket": "chapter-house-1eb7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951966687820:android:41a33e6fa99e5fbc40cae9",
+        "android_client_info": {
+          "package_name": "com.chapterhouse.bookstore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "951966687820-l3bpdkg72jqll2h2lc21jke7vimis4i6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chapterhouse.bookstore",
+            "certificate_hash": "04b612fb3b7cd466364d760fb5a03205b638967c"
+          }
+        },
+        {
+          "client_id": "951966687820-pcunth3hhq7e3ul7r884c3utmq8unhbj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGnTM9hwN_v3woLpQFY-11hYwiTvPUkWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "951966687820-pcunth3hhq7e3ul7r884c3utmq8unhbj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
